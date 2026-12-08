@@ -13,6 +13,7 @@
     </nav>
     <main>
       <h1>Lemonade for two</h1>
+      <button type="button" id="print-recipe" hidden>Print recipe</button>
       <h2 id="ingredients">Ingredients</h2>
       <ul>
         <li>¼ cup lemon juice</li>
@@ -26,5 +27,10 @@
         <li>Divide the lemonade between two glasses.</li>
       </ol>
     </main>
+    <script>
+      const printButton = document.getElementById("print-recipe");
+      printButton.addEventListener("click", () => window.print());
+      printButton.hidden = false;
+    </script>
   </body>
 </html>
