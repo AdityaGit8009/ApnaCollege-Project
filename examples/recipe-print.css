@@ -13,7 +13,8 @@ body {
   padding: 0;
 }
 
-nav {
+nav,
+#print-recipe {
   display: none;
 }
 
