@@ -4,6 +4,8 @@ This is my Repository. The [practice page](index.html) starts with "Hello World"
 
 Author - Aditya Pratap (Programming Events)
 
+[Open the live demo on Vercel](https://adityagit-apna-college-examples.vercel.app)
+
 ## Local preview
 
 Open [index.html](index.html) directly in a browser. To serve the pages with Python 3, open a terminal in the repository root and run the following command.
